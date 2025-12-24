@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma Parapharmacie en Ligne</title>
+  <link rel="stylesheet" href="panier.css">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+  
+</head>
+
+  <header>
+    <nav class="navbar">
+      <div class="search-box">
+        <input type="text" placeholder="Rechercher">
+        <button type="submit" class="fa fa-search"></button>
+      </div>
+     
+      <div class="site-name">
+        <a href="#"><img src="images/logopara.png" height="350px" alt="Logo"></a>
+      </div>
+      <div class="container1">
+        <div class="heart">
+          <label for=""></label>
+          <a href="#"><i class="fa fa-heart"></i></a>
+        </div>
+        <div class="cart">
+          <label for=""></label>
+          <a href="panier.html"><i class="fa fa-shopping-cart"></i></a>
+        </div>
+        <div class="user">
+          <label for=""></label>
+          <a href="ModifierCompte.html"><i class="fa fa-user"></i></a>
+        </div>
+      </div>     
+    </nav>
+  
+    <hr class="hr22">
+    <div class="container2">
+      <nav >
+        <ul>
+          <li><a href="acceuil.html">Accueil</a></li>
+                <!--
+ <li>
+            <p class="produit">Produits  </p> <br><br> <br> <br>
+                   <ul class="categorie-select" >
+                        <li><a href="Visages.html">Visage</a></li>
+                        <li><a href="cheveux.html">Cheveux</a></li>
+                        <li><a href="#">Corps</a></li>
+                       <li><a href="solaire.html">Solaire</a></li>
+                       <li><a href="#">Complement Alimentaire</a></li>
+                       <li><a href="#">Materiel Medicale</a></li>
+                   </ul>
+                 </li>
+          -->
+          <li><a href="Apropos.html">A Propos</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container2categ">
+      <nav >
+        <ul>
+          <!-- <li ><a href="#"  >Marques <i class="fa fa-caret-down" aria-hidden="true" ></i></a></li>--> 
+          <li><a href="Visages.html">Visages  <i  aria-hidden="true" ></i></a></li>
+           <li><a href="cheveux.html">Cheveux  <i  aria-hidden="true" ></i></a></li>
+           <li><a href="solaire.html">Solaire  <i  aria-hidden="true" ></i></a></li>
+           <li><a href="BebeMaman.html">Bebe maman  <i aria-hidden="true" ></i></a></li>
+           <li><a href="ComplementAlimentaire.html">Compliment alimentaire  <i  aria-hidden="true" ></i></a></li>
+           <li><a href="MaterielMedical.html">Materiel medical  <i  aria-hidden="true" ></i></a></li>
+         </ul>
+      </nav>
+    </div>
+   <br>
+   
+  </header>
+
+<br><br><br><br><br><br><br> <br>
+
+  <body>
+
+   
+    <b class="categ1"> Panier</b>
+  
+    <main class="table">
+      
+      <section class="table__body">
+          <table>
+              <thead>
+                  <tr>
+                      <th>  <span class="icon-arrow">Produit</span></th>
+                      <th>  <span class="icon-arrow">Description</span></th>
+                      <th>  <span class="icon-arrow" >Prix</span></th>
+                      <th>  <span class="icon-arrow">Quantité</span></th>
+                      <th>  <span class="icon-arrow" >Total</span></th>
+                      <th>  <span class="icon-arrow">Action </span></th>
+
+                  </tr>
+              </thead>
+              <tbody>
+                  <tr>
+                      
+                    <td> <img src="images/ACM.PNG" alt=""> </td>
+                    <td> SVR Sérum anti- taches brunes </td>
+                    <td id="Prix">100</td>
+                    <td> <input type="number"  id="qte" class="qte"> </td>
+                    <td id="total"></td>
+                    <td> <i class="fa fa-trash" aria-hidden="true"></i> </td>
+                  </tr>
+                  
+                    <td> <img src="images/Ducray.PNG" alt=""> </td>
+                    <td> Ampoule Anti-Ox Vitamine C </td>
+                    <td>60</td>
+                    <td> <input type="number"> </td>
+                    <td>200</td>
+                    <td> <i class="fa fa-trash"></i> </td>
+                  </tr>
+                  <tr>
+                    <td> <img src="images/experCheveux.PNG" alt=""> </td>
+                    <td> Sérum booster à la vitamine C </td>
+                    <td>100</td>
+                    <td> <input type="number"> </td>
+                    <td>200</td>
+                    <td> <i class="fa fa-trash"></i> </td>
+                  </tr>
+                  <tr>
+                    <td> <img src="images/svrAmpoule.PNG" alt=""> </td>
+                    <td> SVR Ampoule Anti-Ox Vitamine C </td>
+                    <td>100</td>
+                    <td> <input type="number"> </td>
+                    <td>200</td>
+                    <td> <i class="fa fa-trash"></i> </td>
+                  </tr>
+                 
+                
+                 
+              </tbody>
+          </table>
+      </section>
+      <aside class="total">
+        <h2>Votre panier</h2>
+        <span >5 articles</span>
+        <span class="wide">777.31 TND</span> <br>
+        <span >Livraison </span>
+        <span class="wide">7 TND</span> <br>
+        <span > <strong>Total TTC</strong> </span>
+        <span class="wide"> <strong>777.317 TND</strong> </span> <br>
+        <p>Vous avez un code promos?</p> <br>
+        <button> <strong>Commander</strong> </button> 
+    
+    
+      </aside>
+  </main>
+
+ <script>
+var prix=document.getElementById("prix");
+var total=document.getElementById("total");
+var qte=document.getElementById("qte");
+
+total=prix*qte;
+
+ </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+  <footer>
+    
+<br><br>
+<hr class="foot">
+    <section   class="newsletter">
+      <div>
+        <img src="images/logopara (2).png" height="350px" alt="Logo">
+      
+        <p>Pharma-shop.tn est N°1 parapharmacie <br>en ligne en Tunisie.
+           Vous trouverez chez <br> tous vos produits 
+           parapharmaceutique <br>(santé, beauté, minceur...)</p>
+      </div>
+
+      <div>
+        <br>
+        <h1>Informations</h1>
+        <br>
+        <ul>
+          <li><a href="#">Promotions</a></li><!--/li-->
+          <li><a href="#">Nouveaux produits</a></li><!--/li-->
+          <li><a href="#">Meilleures ventes</a></li><!--/li-->
+          <li><a href="Contact.html">Contactez-nous</a></li><!--/li-->
+          <li><a href="Apropos.html">A propos</a></li><!--/li-->
+        </ul>
+      </div>
+
+
+      <div>
+        <br>
+        <h1>Mon Compte</h1>
+        <br>
+        <ul>
+          <li><a href="#">Mes commandes</a></li><!--/li-->
+          <li><a href="#">Mes avoires</a></li><!--/li-->
+          <li><a href="#">Mes adresses</a></li><!--/li-->
+          <li><a href="#">Mes informations personnels</a></li><!--/li-->
+          <li><a href="#">Mes bon de réduction</a></li><!--/li-->
+        </ul>
+      </div>
+
+      <div>
+        <br>
+          <h1>Service Client</h1>
+          <br>
+          <p>
+            <b>Tél</b><br>
+            <span class="tel">
+              +216 70 608 000
+
+            </span>
+          </p>
+          <p>
+            <b>Email</b> <br>
+            <span class="tel">
+              contact@pharma-shop.tn
+
+            </span>
+          </p>
+      </div>
+      
+      
+     
+
+
+
+
+
+			
+
+		</section><!--/newsletter--><br>
+
+    <div >
+      
+     
+     
+      <p class="droit">© 2023 Ma Parapharmacie en Ligne - Tous droits réservés</p>
+
+
+    </div>
+
+  </footer>
+ 
+</body>
+</html>
